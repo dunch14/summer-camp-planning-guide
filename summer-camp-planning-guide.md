@@ -2,7 +2,7 @@
 
 Copy-and-paste prompts for turning school dates, camps, vacations and family help into one plan with a calendar, costs and booking deadlines.
 
-They work for any school district. Replace everything in [brackets], and delete lines that don't apply. Details for Charlotte, NC families are at the end.
+They work wherever you live. Replace everything in [brackets], and delete lines that don't apply. Want to see one area filled in? Open the [Charlotte, NC example](example-charlotte-nc.md).
 
 **You'll end up with:**
 
@@ -26,11 +26,12 @@ They work for any school district. Replace everything in [brackets], and delete 
 | You need | Why | Example |
 |---|---|---|
 | **Each child's age and the grade they'll enter in the fall** | Most camps are split by age or grade, and some use one and some the other. Give both. | Age 6, rising 1st grade |
+| **Where you live** | School dates, camps, holidays and weather all depend on it. | City or town, and state, province or country |
 | **Your school or school system** | It sets the first and last day you need camp. | One of the three options below |
 
 **Choose the school option that fits you:**
 
-- **County, city or district system:** "[County] Public Schools, [state]"
+- **County, city or district system:** "[County] Public Schools, [state or province]"
 - **A specific school:** private, charter, magnet, year-round or early college schools often have their own calendar. Give the school's name, city and calendar link if you have it.
 - **Your own dates:** if the calendar isn't posted, or your kids attend different schools, give the first and last day you need care for each child.
 
@@ -52,8 +53,12 @@ They work for any school district. Replace everything in [brackets], and delete 
 ```text
 Help me plan summer camps for [year].
 
+WHERE WE LIVE (required)
+- [City or town, and state, province or country]
+Use the school breaks, public holidays, weather and currency for this area.
+
 SCHOOL (required - keep one line)
-- School system: [county, city or district, and state]
+- School system: [county, city or district, and state or province]
 - Specific school: [school name and city] [calendar link, if you have it]
 - My own dates: we need care from [date] to [date]
 Unless I gave my own dates, look up the last day of school and the first day of the next school year.
@@ -84,7 +89,7 @@ WHAT MATTERS TO US
 - Care needed from [time] to [time]
 - Farthest we'd drive: [minutes]
 - Budget: [total, or per week]
-- Weather: [for example, no outdoor camps in the afternoon heat]
+- Weather: [anything to avoid, such as outdoor camps in afternoon heat, or all-day outdoor camps where it rains a lot]
 - Discounts: [memberships, sibling discounts]
 
 PLEASE MAKE
@@ -104,13 +109,13 @@ Only include camps that accept each child's age and grade. Use this year's dates
 ### 1. Find the school dates
 
 ```text
-We're planning our summer camp schedule. Look up the [county, city or district] school calendar for the last day of school this year and the first day of next school year. Include any snow makeup days that could push back the last day.
+We live in [city or town, and state, province or country] and we're planning our summer camp schedule. Look up the [county, city or district] school calendar for the last day of school this year and the first day of next school year. Include any weather makeup days that could push back the last day, and any public holidays in between.
 ```
 
 **For a specific school:**
 
 ```text
-My child goes to [school name] in [city, state]. Find that school's own calendar, not just the district's, and give me the last day of school and the first day of next school year. Here's the link: [calendar link]
+My child goes to [school name] in [city, state]. Find that school's own calendar, not just the local school system's, and give me the last day of school and the first day of next school year. Here's the link: [calendar link]
 ```
 
 **For kids at different schools:**
@@ -175,7 +180,7 @@ Show which weeks each one runs, which fit a rising [grade] grader, and the best 
 ### 6. Add your limits
 
 ```text
-It gets very hot here in summer, so avoid outdoor camps in the afternoon. Tell me which camps are likely outdoors, and which ones don't say so I can ask.
+Summers here are usually [hot, rainy, smoky, mild]. Avoid [for example, outdoor camps in the afternoon]. Tell me which camps are likely outdoors, and which ones don't say so I can ask.
 ```
 
 Other limits to try: a budget cap, no more than two sports weeks in a row, one drop-off for siblings, or pickup by a certain time.
@@ -274,7 +279,7 @@ This gives you the whole summer at a glance, to print, email or text.
 Make a one-page grid of our final summer plan that I can share. Give it to me as a PDF for printing and a PNG picture for texting.
 
 LAYOUT
-- Letter size, portrait, all on one page, and easy to read on a phone
+- [Letter or A4] size, portrait, all on one page, and easy to read on a phone
 - Title: "Summer [year] camp schedule," with the last and first days of school underneath
 - One row for each week, in date order. Give short weeks, holidays and single days their own row.
 - Columns: Dates, Morning, Afternoon, Where, Price
@@ -375,39 +380,24 @@ Remind me the day before each registration date and price deadline.
 - [ ] **You know the indoor and outdoor plan,** including what happens in extreme heat or storms.
 - [ ] **You've read the refund policy** and written down the last day to cancel.
 - [ ] **Water camps:** you know the swim level required.
-- [ ] **Holiday weeks:** you know whether camp is closed or shorter around July 4.
+- [ ] **Holiday weeks:** you know whether camp is closed or shorter around public holidays.
 - [ ] **Your calendar is right.** After importing, check one camp day, one early-finish day and each sign-up alert.
 - [ ] **Accounts are ready.** Create registration logins before sign-ups open.
 - [ ] **Helpers have confirmed** their dates.
-- [ ] **Receipts are saved,** along with each camp's tax ID, if you use a dependent care FSA or claim the child care tax credit.
+- [ ] **Receipts are saved,** along with each camp's tax ID, if you might claim a child care tax benefit. In the US, that includes a dependent care FSA or the child care tax credit.
 
 ## Dates that are easy to forget
 
-Snow makeup days, the Juneteenth and July 4 holidays, religious holidays, family weddings and reunions, visitors, sports tryouts, music or swim lessons, summer school, school orientation, checkups and camp health forms, and the last few days before school starts.
+Weather makeup days, public holidays (in the US, Juneteenth and July 4), religious holidays, family weddings and reunions, visitors, sports tryouts, music or swim lessons, summer school, school orientation, checkups and camp health forms, and the last few days before school starts.
 
 ---
 
-## For Charlotte, NC families: summer 2027
+## Make a page for your area
 
-Checked December 27, 2026. Confirm on each site before you book.
+Once you've done the research, save it for next year or for other families nearby. Leave your own plans out.
 
-**Charlotte-Mecklenburg Schools (CMS), [traditional calendar](https://www.cmsk12.org/calendar)**
+```text
+Make a one-page camp guide for families in [area], for summer [year]. Include the school dates, and a table of the camps we looked up with ages or grades, dates, prices, registration dates and links. Add any local tips we learned. Write names exactly as each camp does, and put the date you checked at the top. Mark anything not posted yet. Leave out my family's plans, names and travel dates.
+```
 
-- Last day of school: Wednesday, June 9, 2027
-- First day of school: Tuesday, August 24, 2027
-- June 10 and 11 are possible makeup days
-- Hawthorne Academy and the early and middle colleges have separate calendars
-
-| Program | Ages or grades | Summer 2027 | Price | Registration |
-|---|---|---|---|---|
-| [Charlotte Christian](https://www.charlottechristian.com/campus-life/summer-camps) | JK and up, varies by camp | Weeks of June 7, 14, 21, 28, July 12, 19 | Mostly $190-$200 per half-day camp, plus a $35 fee per child ($45 after May 18) | Opens January 4 |
-| [Charlotte Country Day](https://www.charlottecountryday.org/summer) | Age 4 to rising 8th for most camps | June 7 to August 13, including July 6-9 | Varies by camp, plus a $15 fee | Opens January 5 at 8 pm on CampDoc |
-| [Queens soccer](https://www.queensusoccercamps.com/) | 5-14 | Weeks of June 7, 14, 21, 28, July 12, 19, 26 | Full day $300, half day $150 through December 31. January: $325 / $160. Later: $350 / $175 | On the camp website |
-| [Queens girls' soccer](https://www.queensgirlssoccercamps.com/content/youth-summer-camps/youth-summer-day-camp-week-1) | 4-12 | Weeks of June 14 and July 5 (girls), June 21 (coed) | $185 half day, $220 full day, $250 extended day | On the camp website |
-| [Rama tennis camp](https://ramaswimclub.com/rama-tennis-camps-2024-21/) | Ask about the minimum age | Not posted. Ran June to August in 2026 | 2026: $275 mornings, $375 full day. Members $25 less per week | Not posted |
-
-**Local tips**
-
-- Charlotte Christian has a separate [2027 flyer](https://www.charlottechristian.com/fs/resource-manager/view/1af28ee3-3dc1-47dd-9cb6-d37b61455185). Check it as well as the web page, because the two don't match exactly.
-- Kids in both a morning and an afternoon camp at Charlotte Christian or Charlotte Country Day get free lunch supervision. Pack the lunch.
-- Fewer camps run the week of July 5 and in August, so plan those weeks first.
+See the [Charlotte, NC example](example-charlotte-nc.md) for what this looks like.

@@ -1,6 +1,6 @@
 # Summer camp planning guide
 
-Copy-and-paste prompts for planning your kids' summer with [Claude](https://claude.ai). Go from school dates and a list of camps to one plan with a calendar, costs, backups and booking deadlines.
+Copy-and-paste prompts for planning your kids' summer with [Claude](https://claude.ai). Go from school dates and a list of camps to one plan with a calendar, costs, backups and booking deadlines. **It works wherever you live.**
 
 **[Open the guide](summer-camp-planning-guide.md)**
 
@@ -18,6 +18,7 @@ Copy-and-paste prompts for planning your kids' summer with [Claude](https://clau
 
 You need:
 
+- **Where you live.** Claude uses it to find your school dates, camps and public holidays.
 - **Each child's age and the grade they'll enter in the fall.** Most camps are split by age or grade.
 - **Your school or school system,** or your own start and end dates.
 
@@ -42,12 +43,14 @@ Prefer to go one step at a time? Use the 12 step-by-step prompts in order, in th
 | Steps 10-12 | Create a shareable plan, calendar files and a one-page grid |
 | When plans change | Swap camps, handle a full camp or set reminders |
 | Check before you pay | Avoid common booking mistakes |
-| Charlotte, NC | Summer 2027 school dates and camp details |
+| Make a page for your area | Save your research for next year or for other families nearby |
+
+**Want to see an example?** [Charlotte, NC, summer 2027](example-charlotte-nc.md) shows school dates and camps for one area.
 
 ## Good to know
 
-- **The prompts work anywhere.** The Charlotte section is an example, and you can ignore it if you live elsewhere.
-- **Camp details go out of date.** The Charlotte dates and prices were checked December 27, 2026. Confirm on each camp's website before you book.
+- **Charlotte is only an example.** Nothing in the prompts depends on it.
+- **Camp details go out of date.** The dates and prices in the Charlotte example were checked December 27, 2026. Confirm on each camp's website before you book.
 - **Protect your family's privacy.** Use nicknames, and don't post a finished plan publicly. It shows when you'll be away from home.
 
 This is a personal project. It isn't affiliated with Anthropic, any school or any camp listed.
