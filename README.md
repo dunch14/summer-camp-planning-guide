@@ -45,12 +45,9 @@ Prefer to go one step at a time? Use the 12 step-by-step prompts in order, in th
 | Check before you pay | Avoid common booking mistakes |
 | Make a page for your area | Save your research for next year or for other families nearby |
 
-**Want to see an example?** [Charlotte, NC, summer 2027](example-charlotte-nc.md) shows school dates and camps for one area.
-
 ## Good to know
 
-- **Charlotte is only an example.** Nothing in the prompts depends on it.
-- **Camp details go out of date.** The dates and prices in the Charlotte example were checked December 27, 2026. Confirm on each camp's website before you book.
+- **Camp details go out of date.** Confirm dates and prices on each camp's website before you book.
 - **Protect your family's privacy.** Use nicknames, and don't post a finished plan publicly. It shows when you'll be away from home.
 
 This is a personal project. It isn't affiliated with Anthropic, any school or any camp listed.

@@ -2,7 +2,7 @@
 
 Copy-and-paste prompts for turning school dates, camps, vacations and family help into one plan with a calendar, costs and booking deadlines.
 
-They work wherever you live. Replace everything in [brackets], and delete lines that don't apply. Want to see one area filled in? Open the [Charlotte, NC example](example-charlotte-nc.md).
+They work wherever you live. Replace everything in [brackets], and delete lines that don't apply.
 
 **You'll end up with:**
 
@@ -399,5 +399,3 @@ Once you've done the research, save it for next year or for other families nearb
 ```text
 Make a one-page camp guide for families in [area], for summer [year]. Include the school dates, and a table of the camps we looked up with ages or grades, dates, prices, registration dates and links. Add any local tips we learned. Write names exactly as each camp does, and put the date you checked at the top. Mark anything not posted yet. Leave out my family's plans, names and travel dates.
 ```
-
-See the [Charlotte, NC example](example-charlotte-nc.md) for what this looks like.
