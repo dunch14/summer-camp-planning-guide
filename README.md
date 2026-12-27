@@ -45,6 +45,8 @@ Prefer to go one step at a time? Use the 12 step-by-step prompts in order, in th
 | Check before you pay | Avoid common booking mistakes |
 | Make a page for your area | Save your research for next year or for other families nearby |
 
+**Want to see it filled in?** The [Juniper Falls example](example-juniper-falls.md) shows a completed prompt and the plan that comes back. The town, family and camps are made up.
+
 ## Good to know
 
 - **Camp details go out of date.** Confirm dates and prices on each camp's website before you book.

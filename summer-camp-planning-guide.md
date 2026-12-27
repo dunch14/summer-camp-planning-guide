@@ -2,7 +2,7 @@
 
 Copy-and-paste prompts for turning school dates, camps, vacations and family help into one plan with a calendar, costs and booking deadlines.
 
-They work wherever you live. Replace everything in [brackets], and delete lines that don't apply.
+They work wherever you live. Replace everything in [brackets], and delete lines that don't apply. To see it filled in, open the [Juniper Falls example](example-juniper-falls.md), which uses a made-up town and family.
 
 **You'll end up with:**
 
